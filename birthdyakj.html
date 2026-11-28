@@ -1,0 +1,493 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chinoooo's Birthday ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&family=Dancing+Script:wght@500;600;700&family=Noto+Sans+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Poppins, sans-serif;
+  background: linear-gradient(135deg,#ffe0ed,#f5d8ff,#dceaff);
+  color: #783d65;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+.page {
+  min-height: 100vh;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 14px;
+  text-align: center;
+}
+
+.page.active {
+  display: flex;
+  animation: appear .8s ease;
+}
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.card {
+  width: 100%;
+  max-width: 720px;
+  padding: 30px 22px;
+  background: #ffffffdf;
+  border: 2px solid white;
+  border-radius: 28px;
+  box-shadow: 0 12px 40px #bb6b9b35;
+}
+
+h1 {
+  font-family: Pacifico, cursive;
+  color: #db5796;
+  font-size: clamp(28px,7vw,43px);
+  margin-bottom: 15px;
+}
+
+h2 {
+  color: #d95796;
+  margin: 15px 0;
+}
+
+p {
+  line-height: 1.8;
+  margin: 13px 0;
+}
+
+button {
+  border: 0;
+  background: #e75a9d;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 30px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin: 8px;
+  transition: .3s;
+  box-shadow: 0 5px 15px #e75a9d35;
+}
+
+button:hover {
+  transform: scale(1.06);
+  background: #c93d83;
+}
+
+.purple {
+  background: #a979c5;
+}
+
+.gold {
+  background: #d89b46;
+}
+
+.meme {
+  width: min(100%,240px);
+  max-height: 270px;
+  object-fit: contain;
+  border-radius: 15px;
+  margin: 12px auto;
+  display: block;
+}
+
+.collage {
+  width: 100%;
+  max-width: 570px;
+  border: 8px solid white;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px #b66b9b40;
+  margin: 15px auto;
+  display: block;
+}
+
+.devanagari {
+  font-family: 'Noto Sans Devanagari',sans-serif;
+  color: #c83f83;
+  font-size: clamp(20px,5vw,31px);
+  line-height: 1.8;
+}
+
+.cat {
+  font-size: 80px;
+  display: inline-block;
+  animation: cat 1.5s infinite alternate;
+}
+
+@keyframes cat {
+  to { transform: translateY(-12px) rotate(5deg); }
+}
+
+.flower {
+  font-size: 45px;
+  animation: cat 1s infinite alternate;
+}
+
+.window {
+  margin: 25px auto;
+  width: min(100%,390px);
+  padding: 30px 15px;
+  background: linear-gradient(135deg,#ffc0da,#e9c8ff);
+  border: 12px solid white;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px #b66b9b45;
+  position: relative;
+  transition: 1s;
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.window:after {
+  content: "🌸  🦋  🌸";
+  display: block;
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.window.open {
+  transform: translateX(110%);
+  opacity: 0;
+}
+
+.letter {
+  background: #fff9f4;
+  padding: 25px;
+  border-radius: 17px;
+  text-align: left;
+  line-height: 2;
+  font-size: 14px;
+  white-space: pre-line;
+  color: #705069;
+  box-shadow: 0 5px 20px #d9a6bb40;
+}
+
+.letter-heading {
+  font-family: 'Dancing Script',cursive;
+  font-size: 40px;
+  color: #df5796;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.heart {
+  position: fixed;
+  bottom: -40px;
+  pointer-events: none;
+  z-index: 100;
+  animation: float 6s linear forwards;
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+footer {
+  font-size: 12px;
+  color: #b27b9b;
+  margin-top: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1: MARATHI WELCOME -->
+
+<section class="page active" id="page1">
+<div class="card">
+
+<h1>HELLO BHUIMUNGI 😂</h1>
+
+<p class="devanagari">
+तुमरेको हमरेके तरफ से वाढदिवसाचे हार्दिक हार्दिक पांड्या!
+</p>
+
+<img class="meme" src="hardik.jpeg" alt="Hardik Pandya">
+
+<img class="meme" src="sammer.png" alt="Sameer Chougule">
+
+<div class="cat">🐱</div>
+<div class="flower">🌷</div>
+
+<h2>Happy Birthday Chinoooo! 🎂</h2>
+
+<p>Ek chhota sa surprise hai tumhare liye! 😂</p>
+
+<button onclick="next(2)">NEXT SURPRISE 🎁</button>
+
+</div>
+</section>
+
+
+<!-- PAGE 2: YES OR NO -->
+
+<section class="page" id="page2">
+<div class="card">
+
+<h1>Hey Chinoooo! 👀</h1>
+
+<h2>Do you want to see something COOL?</h2>
+
+<div style="font-size:80px">🎀✨</div>
+
+<button onclick="next(3)">YESSS! 💗</button>
+
+<button class="purple" onclick="showNo()">NO 🙄</button>
+
+<div id="noMessage" style="display:none">
+
+<h2>AREEEE! 😡</h2>
+
+<img src="Sallu.jpeg" class="meme" alt="Angry Salman Khan">
+
+<p>MAI AA JAU KYA APNI PAR?! 😂</p>
+
+<button onclick="next(3)">Okay okay YES! 😭</button>
+
+</div>
+
+</div>
+</section>
+
+
+<!-- PAGE 3: COLLAGE -->
+
+<section class="page" id="page3">
+<div class="card">
+
+<h1>LOOK AT YOUUU! 🥹❤️</h1>
+
+<p>Our little superstar! 🌷</p>
+
+<img src="chinoo.jpeg" class="collage" alt="Cousins forever photo collage">
+
+<h2>COUSINS FOREVER! ♡</h2>
+
+<p>Some memories never get old. 💗</p>
+
+<button onclick="next(4)">ONE MORE THING ➜</button>
+
+</div>
+</section>
+
+
+<!-- PAGE 4: BIRTHDAY QUESTION -->
+
+<section class="page" id="page4">
+<div class="card">
+
+<h1>HAPPY BIRTHDAY AGAIN! 🎉</h1>
+
+<div style="font-size:85px">🎂🎈🎊</div>
+
+<h2>What do you want on your birthday?</h2>
+
+<p style="font-size:19px;font-weight:600">
+Bata nhi toh maar khayegi! 😂
+</p>
+
+<div style="font-size:70px">😈🎁</div>
+
+<div class="window" id="window">
+<h2 style="font-family:Pacifico">A SECRET WINDOW</h2>
+<p>Something special is hidden behind this window...</p>
+<p>SWIPE TO OPEN ➜</p>
+</div>
+
+<button onclick="openWindow()">SWIPE THE WINDOW 🌸</button>
+
+</div>
+</section>
+
+
+<!-- PAGE 5: EMOTIONAL LETTER -->
+
+<section class="page" id="page5">
+<div class="card">
+
+<div class="letter-heading">For My Chinoooo 💌</div>
+
+<img src="chinoo.jpeg" class="collage" alt="Our memories">
+
+<div class="letter">
+
+Chinoooo! ❤️
+
+You are my cousin, but honestly, you are so much more than that. You're my favourite cousin, my sibling, my sister and my best friend. From childhood till today, you've always been there with me. Since we're the same age, our bond has always been a little different. All those childhood memories, the masti we did, our fights and those little moments still make me smile.
+
+Honestly, I haven't shared as much with anyone as I have with you. My parents are a little strict, so sometimes I can't share my problems with them, but I end up telling you everything. You're that one person jiske saath I can share literally anything without thinking twice. And I genuinely hope ki tu bhi apni saari baatein mere saath share karti hogi.
+
+Me, you,Didi, Ashu, Shanu and Sona... I think we are the best cousin gang ever bhaiii! 😭❤️ Whenever we all come together, there's a different kind of peace. It feels like yaar, I wish these people could stay with me forever. I wish we could always be together like this, but uk life doesn't work that way.
+
+You only come for 4-5 days during Diwali and summer vacations, and those days pass so quickly ki pata bhi nahi chalta. I genuinely wish those days could last a little longer. Every moment spent with you is special to me.
+
+And honestly, ragebaiting you is one of my favourite things to do 😭😂 Ek alag hi peace milta hai tujhe irritate karke. Although, that's a different story ki tujhe gussa dilane ke baad tujhe manana bhi mujhe hi padta hai. Bhav toh bohot khati hai , but it's okay,
+
+You're not just my cousin, you're literally my best friend. Thank you for always supporting me, listening to my nonsense, understanding me and being there whenever I need someone. I'm genuinely lucky to have you in my life. ❤️
+
+I just hope our bond stays the same forever, hum kabhi ek dusre se door na ho, and most importantly, we never stop sharing everything with each other.
+
+Once again, HAPPIEST BIRTHDAY CHINOOOO! ❤️ Love you sisoo
+
+</div>
+
+<button onclick="next(6)">ONE LAST SURPRISE... 👀</button>
+
+</div>
+</section>
+
+
+<!-- PAGE 6: FINAL BIRTHDAY CELEBRATION -->
+
+<section class="page" id="page6">
+<div class="card">
+
+<h1>HAPPIEST BIRTHDAY!</h1>
+
+<h1>CHINOOOO! ❤️</h1>
+
+<div style="font-size:85px">🎂🎉🥳</div>
+
+<h2>THIS DAY IS ALL ABOUT YOU! 💗</h2>
+
+<p>
+Keep smiling, keep shining and never change!
+</p>
+
+<p>
+I hope your life is always filled with happiness, love and endless memories. 🌷
+</p>
+
+<div style="font-size:65px">🎀💐🦋</div>
+
+<h2>LOVE YOU SISOO! 💗</h2>
+
+<button onclick="celebrate()">CELEBRATE AGAIN! 🎊</button>
+
+</div>
+</section>
+
+
+<script>
+
+// PAGE NAVIGATION
+
+function next(number) {
+
+  document.querySelectorAll('.page').forEach(p => {
+    p.classList.remove('active');
+  });
+
+  document.getElementById('page' + number).classList.add('active');
+
+  window.scrollTo(0,0);
+
+  if (number === 3 || number === 6) {
+    celebrate();
+  }
+
+}
+
+
+// NO BUTTON
+
+function showNo() {
+
+  document.getElementById('noMessage').style.display = 'block';
+
+  celebrate();
+
+}
+
+
+// WINDOW OPENING
+
+function openWindow() {
+
+  const secretWindow = document.getElementById('window');
+
+  if (secretWindow.classList.contains('open')) {
+    return;
+  }
+
+  secretWindow.classList.add('open');
+
+  setTimeout(() => {
+    next(5);
+  },900);
+
+}
+
+
+// SWIPE GESTURE
+
+let startX = 0;
+
+const secretWindow = document.getElementById('window');
+
+secretWindow.addEventListener('touchstart', e => {
+  startX = e.touches[0].clientX;
+});
+
+secretWindow.addEventListener('touchend', e => {
+
+  let endX = e.changedTouches[0].clientX;
+
+  if (startX - endX > 60 || endX - startX > 60) {
+    openWindow();
+  }
+
+});
+
+
+// FLOATING HEARTS AND CONFETTI
+
+function celebrate() {
+
+  const symbols = ['❤️','💗','💕','🎉','✨','🎀','🌸','🎊'];
+
+  for (let i = 0; i < 45; i++) {
+
+    let item = document.createElement('div');
+
+    item.className = 'heart';
+
+    item.innerHTML = symbols[Math.floor(Math.random() * symbols.length)];
+
+    item.style.left = Math.random() * 100 + 'vw';
+
+    item.style.fontSize = (18 + Math.random() * 25) + 'px';
+
+    item.style.animationDuration = (3 + Math.random() * 5) + 's';
+
+    document.body.appendChild(item);
+
+    setTimeout(() => item.remove(),8000);
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
